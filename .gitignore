@@ -1,0 +1,4 @@
+face.o
+.stage/
+.DS_Store
+*.app/

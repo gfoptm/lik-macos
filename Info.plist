@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.gleb.Lik</string>
+<key>CFBundleExecutable</key><string>Lik</string>
+<key>CFBundleName</key><string>Лик</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>2.0</string>
+<key>LSUIElement</key><true/>
+<key>NSCameraUsageDescription</key><string>Лик сравнивает ваше лицо с образцом на этом Mac. Кадры не сохраняются.</string>
+</dict></plist>
